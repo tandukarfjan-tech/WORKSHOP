@@ -27,7 +27,7 @@ print("Unpacked:", name, age, score)
 name1, *others= student_info
 print("Name", name1)
 print("others", others)
-"""
+
 
 student_name= ["Ram", "Shyam", "Sita", "Gita"]
 print("\nFirst student:", student_name[0])
@@ -41,4 +41,32 @@ student_names.append("Eve")
 print("After appending eve:", student_names)
 
 #list comprehension
-student_name
+  
+
+
+student_record = ("Alice", 20, 85.5 "computer science")
+print("Student record Tuple:", student_record)
+
+print("Name:", student_record[0])
+print("age:", student_record[1])
+
+name, age, score, department = student_record
+print("Unpacked:" name, "is", age, "year old", "scored",score, is)
+"""
+
+print("\n--- Sets ---")
+print("="*50)
+course_A ={"Alice", "Bob", "Charlie", "Diana"}
+course_B ={"Charlie", "Diana", "Eve", "Frank"}
+
+print("Course A student:", course_A)
+print("Course B student:", course_B)
+
+print("\nStudents in both courses:",course_A & course_B)
+print("\nStudents in either courses:",course_A | course_B)
+print("Only one course A:",course_A - course_B)
+print("Only in one course:",course_A ^ course_B)
+
+scores_with_duplicates = [85, 92, 85, 78, 92, 85]
+unique_scores = list(set (scores_with_duplicates))
+print("\nOrfinal scores")
